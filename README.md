@@ -1,5 +1,7 @@
 # LAB 19 · Dataset từ environment của bạn
 
+[Bài nộp · Tìm đường trên bản đồ một chiều](submission/README.md) · [Thông tin nhóm](TEAM.md)
+
 **Dựng một environment nhỏ có verifier, rồi dùng nó để sinh và lọc một dataset của riêng bạn.**
 
 Đề tài, công cụ, model, ngôn ngữ, cách làm: bạn chọn. Không có starter pack, không có bước bắt buộc.

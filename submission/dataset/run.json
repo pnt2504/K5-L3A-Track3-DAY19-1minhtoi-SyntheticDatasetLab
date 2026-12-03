@@ -1,0 +1,93 @@
+{
+  "model_repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+  "model_file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "model_revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "python": "3.11.9",
+  "llama_cpp_python": "0.3.23",
+  "runtime": {
+    "chat_format": "chatml",
+    "n_ctx": 512,
+    "n_threads": 4,
+    "n_gpu_layers": 0
+  },
+  "sampling": {
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": 40,
+    "max_tokens": 64
+  },
+  "chat_prefix": [
+    {
+      "role": "system",
+      "content": "You are a route planner for one-way roads. C -> A means you can go from C to A. Use only those roads. Never revisit a city. Stop as soon as you reach the destination. Return only the ordered route as a JSON array of city names, including the start and destination."
+    },
+    {
+      "role": "user",
+      "content": "Start: P\nDestination: S\nOne-way roads:\nP -> R, R -> S, P -> Q, S -> Q\nGive a route starting at P and ending at S."
+    },
+    {
+      "role": "assistant",
+      "content": "[\"P\", \"R\", \"S\"]"
+    },
+    {
+      "role": "user",
+      "content": "Start: J\nDestination: N\nOne-way roads:\nL -> M, J -> K, J -> L, M -> N, K -> J\nGive a route starting at J and ending at N."
+    },
+    {
+      "role": "assistant",
+      "content": "[\"J\", \"L\", \"M\", \"N\"]"
+    }
+  ],
+  "tasks": [
+    [
+      1920,
+      1
+    ],
+    [
+      1921,
+      2
+    ],
+    [
+      1922,
+      3
+    ],
+    [
+      1923,
+      1
+    ],
+    [
+      1924,
+      2
+    ],
+    [
+      1925,
+      3
+    ],
+    [
+      1926,
+      1
+    ],
+    [
+      1927,
+      2
+    ],
+    [
+      1928,
+      3
+    ],
+    [
+      1929,
+      1
+    ],
+    [
+      1930,
+      2
+    ],
+    [
+      1931,
+      3
+    ]
+  ],
+  "attempts_per_task": 5
+}
